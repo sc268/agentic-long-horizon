@@ -1,0 +1,349 @@
+{
+  "PROJ": {
+    "project_key": "PROJ",
+    "statuses": [
+      "Backlog",
+      "Investigating",
+      "Pending Customer",
+      "Resolved",
+      "Duplicate"
+    ],
+    "transitions": [
+      {
+        "transition_id": "PROJ-T001",
+        "from_status": "Pending Customer",
+        "to_status": "Backlog",
+        "name": "Move Pending Customer -> Backlog"
+      },
+      {
+        "transition_id": "PROJ-T002",
+        "from_status": "Pending Customer",
+        "to_status": "Resolved",
+        "name": "Move Pending Customer -> Resolved"
+      },
+      {
+        "transition_id": "PROJ-T003",
+        "from_status": "Resolved",
+        "to_status": "Duplicate",
+        "name": "Move Resolved -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T004",
+        "from_status": "Resolved",
+        "to_status": "Investigating",
+        "name": "Move Resolved -> Investigating"
+      },
+      {
+        "transition_id": "PROJ-T005",
+        "from_status": "Investigating",
+        "to_status": "Pending Customer",
+        "name": "Move Investigating -> Pending Customer"
+      },
+      {
+        "transition_id": "PROJ-T006",
+        "from_status": "Investigating",
+        "to_status": "Backlog",
+        "name": "Move Investigating -> Backlog"
+      },
+      {
+        "transition_id": "PROJ-T007",
+        "from_status": "Duplicate",
+        "to_status": "Backlog",
+        "name": "Move Duplicate -> Backlog"
+      },
+      {
+        "transition_id": "PROJ-T008",
+        "from_status": "Duplicate",
+        "to_status": "Investigating",
+        "name": "Move Duplicate -> Investigating"
+      },
+      {
+        "transition_id": "PROJ-T009",
+        "from_status": "Pending Customer",
+        "to_status": "Investigating",
+        "name": "Move Pending Customer -> Investigating"
+      },
+      {
+        "transition_id": "PROJ-T010",
+        "from_status": "Investigating",
+        "to_status": "Duplicate",
+        "name": "Move Investigating -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T011",
+        "from_status": "Backlog",
+        "to_status": "Duplicate",
+        "name": "Move Backlog -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T012",
+        "from_status": "Resolved",
+        "to_status": "Pending Customer",
+        "name": "Move Resolved -> Pending Customer"
+      },
+      {
+        "transition_id": "PROJ-T013",
+        "from_status": "Backlog",
+        "to_status": "Investigating",
+        "name": "Move Backlog -> Investigating"
+      },
+      {
+        "transition_id": "PROJ-T014",
+        "from_status": "Resolved",
+        "to_status": "Backlog",
+        "name": "Move Resolved -> Backlog"
+      },
+      {
+        "transition_id": "PROJ-T015",
+        "from_status": "Investigating",
+        "to_status": "Resolved",
+        "name": "Move Investigating -> Resolved"
+      },
+      {
+        "transition_id": "PROJ-T016",
+        "from_status": "Backlog",
+        "to_status": "Pending Customer",
+        "name": "Move Backlog -> Pending Customer"
+      },
+      {
+        "transition_id": "PROJ-T017",
+        "from_status": "Duplicate",
+        "to_status": "Resolved",
+        "name": "Move Duplicate -> Resolved"
+      },
+      {
+        "transition_id": "PROJ-T018",
+        "from_status": "Backlog",
+        "to_status": "Resolved",
+        "name": "Move Backlog -> Resolved"
+      },
+      {
+        "transition_id": "PROJ-T019",
+        "from_status": "Duplicate",
+        "to_status": "Pending Customer",
+        "name": "Move Duplicate -> Pending Customer"
+      },
+      {
+        "transition_id": "PROJ-T020",
+        "from_status": "Pending Customer",
+        "to_status": "Duplicate",
+        "name": "Move Pending Customer -> Duplicate"
+      }
+    ]
+  },
+  "OPS": {
+    "project_key": "OPS",
+    "statuses": [
+      "Queue",
+      "Active",
+      "Pending",
+      "Resolved",
+      "Complete"
+    ],
+    "transitions": [
+      {
+        "transition_id": "OPS-T001",
+        "from_status": "Active",
+        "to_status": "Pending",
+        "name": "Move Active -> Pending"
+      },
+      {
+        "transition_id": "OPS-T002",
+        "from_status": "Complete",
+        "to_status": "Queue",
+        "name": "Move Complete -> Queue"
+      },
+      {
+        "transition_id": "OPS-T003",
+        "from_status": "Resolved",
+        "to_status": "Complete",
+        "name": "Move Resolved -> Complete"
+      },
+      {
+        "transition_id": "OPS-T004",
+        "from_status": "Pending",
+        "to_status": "Complete",
+        "name": "Move Pending -> Complete"
+      },
+      {
+        "transition_id": "OPS-T005",
+        "from_status": "Pending",
+        "to_status": "Active",
+        "name": "Move Pending -> Active"
+      },
+      {
+        "transition_id": "OPS-T006",
+        "from_status": "Queue",
+        "to_status": "Pending",
+        "name": "Move Queue -> Pending"
+      },
+      {
+        "transition_id": "OPS-T007",
+        "from_status": "Pending",
+        "to_status": "Queue",
+        "name": "Move Pending -> Queue"
+      },
+      {
+        "transition_id": "OPS-T008",
+        "from_status": "Complete",
+        "to_status": "Pending",
+        "name": "Move Complete -> Pending"
+      },
+      {
+        "transition_id": "OPS-T009",
+        "from_status": "Active",
+        "to_status": "Resolved",
+        "name": "Move Active -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T010",
+        "from_status": "Resolved",
+        "to_status": "Queue",
+        "name": "Move Resolved -> Queue"
+      },
+      {
+        "transition_id": "OPS-T011",
+        "from_status": "Queue",
+        "to_status": "Complete",
+        "name": "Move Queue -> Complete"
+      },
+      {
+        "transition_id": "OPS-T012",
+        "from_status": "Resolved",
+        "to_status": "Pending",
+        "name": "Move Resolved -> Pending"
+      },
+      {
+        "transition_id": "OPS-T013",
+        "from_status": "Active",
+        "to_status": "Complete",
+        "name": "Move Active -> Complete"
+      },
+      {
+        "transition_id": "OPS-T014",
+        "from_status": "Pending",
+        "to_status": "Resolved",
+        "name": "Move Pending -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T015",
+        "from_status": "Complete",
+        "to_status": "Active",
+        "name": "Move Complete -> Active"
+      },
+      {
+        "transition_id": "OPS-T016",
+        "from_status": "Active",
+        "to_status": "Queue",
+        "name": "Move Active -> Queue"
+      },
+      {
+        "transition_id": "OPS-T017",
+        "from_status": "Resolved",
+        "to_status": "Active",
+        "name": "Move Resolved -> Active"
+      },
+      {
+        "transition_id": "OPS-T018",
+        "from_status": "Queue",
+        "to_status": "Resolved",
+        "name": "Move Queue -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T019",
+        "from_status": "Queue",
+        "to_status": "Active",
+        "name": "Move Queue -> Active"
+      },
+      {
+        "transition_id": "OPS-T020",
+        "from_status": "Complete",
+        "to_status": "Resolved",
+        "name": "Move Complete -> Resolved"
+      }
+    ]
+  },
+  "APP": {
+    "project_key": "APP",
+    "statuses": [
+      "To Do",
+      "In Progress",
+      "Waiting",
+      "Done"
+    ],
+    "transitions": [
+      {
+        "transition_id": "APP-T001",
+        "from_status": "To Do",
+        "to_status": "In Progress",
+        "name": "Move To Do -> In Progress"
+      },
+      {
+        "transition_id": "APP-T002",
+        "from_status": "In Progress",
+        "to_status": "To Do",
+        "name": "Move In Progress -> To Do"
+      },
+      {
+        "transition_id": "APP-T003",
+        "from_status": "Done",
+        "to_status": "To Do",
+        "name": "Move Done -> To Do"
+      },
+      {
+        "transition_id": "APP-T004",
+        "from_status": "Waiting",
+        "to_status": "To Do",
+        "name": "Move Waiting -> To Do"
+      },
+      {
+        "transition_id": "APP-T005",
+        "from_status": "In Progress",
+        "to_status": "Done",
+        "name": "Move In Progress -> Done"
+      },
+      {
+        "transition_id": "APP-T006",
+        "from_status": "To Do",
+        "to_status": "Done",
+        "name": "Move To Do -> Done"
+      },
+      {
+        "transition_id": "APP-T007",
+        "from_status": "Done",
+        "to_status": "In Progress",
+        "name": "Move Done -> In Progress"
+      },
+      {
+        "transition_id": "APP-T008",
+        "from_status": "In Progress",
+        "to_status": "Waiting",
+        "name": "Move In Progress -> Waiting"
+      },
+      {
+        "transition_id": "APP-T009",
+        "from_status": "Waiting",
+        "to_status": "Done",
+        "name": "Move Waiting -> Done"
+      },
+      {
+        "transition_id": "APP-T010",
+        "from_status": "Waiting",
+        "to_status": "In Progress",
+        "name": "Move Waiting -> In Progress"
+      },
+      {
+        "transition_id": "APP-T011",
+        "from_status": "To Do",
+        "to_status": "Waiting",
+        "name": "Move To Do -> Waiting"
+      },
+      {
+        "transition_id": "APP-T012",
+        "from_status": "Done",
+        "to_status": "Waiting",
+        "name": "Move Done -> Waiting"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "seed": 424242,
+  "worlds": [
+    {
+      "world_id": "world-0001",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0001",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0002",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0002",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0003",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0003",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0004",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0004",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0005",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0005",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0006",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0006",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0007",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0007",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    },
+    {
+      "world_id": "world-0008",
+      "world_dir": "data/synth/worlds_recipe_smoke/world-0008",
+      "issues": 15,
+      "task_candidate_issues": 12,
+      "pages": 10
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "trace_file": "data/datasets/recipe_smoke_fold0/sft_traces_train.jsonl",
+  "num_traces": 158,
+  "num_violating_steps": 0,
+  "examples": []
+}

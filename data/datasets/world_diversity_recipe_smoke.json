@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "world_root": "data/synth/worlds_recipe_smoke",
+  "num_worlds": 8,
+  "world_ids": [
+    "world-0001",
+    "world-0002",
+    "world-0003",
+    "world-0004",
+    "world-0005",
+    "world-0006",
+    "world-0007",
+    "world-0008"
+  ],
+  "workflow": {
+    "distinct_workflow_signatures": 11,
+    "workflow_signature_counts": {
+      "Triage|In Progress|Waiting for Customer|Done|Duplicate": 4,
+      "Triage|Analyzing|Waiting|Resolved|Closed": 1,
+      "To Do|In Progress|Waiting|Done": 3,
+      "To Do|Analyzing|Waiting for Customer|Closed|Duplicate": 1,
+      "Backlog|Investigating|On Hold|Mitigated|Done": 3,
+      "Backlog|Investigating|Pending Customer|Resolved|Duplicate": 1,
+      "Queued|In Progress|On Hold|Done": 2,
+      "Intake|Working|Waiting|Done|Duplicate": 2,
+      "Backlog|Investigating|Pending|Resolved|Closed": 2,
+      "Backlog|Investigating|Pending|Resolved": 3,
+      "Queued|In Progress|Waiting for Customer|Mitigated|Closed": 2
+    }
+  },
+  "transitions": {
+    "transition_count_distribution": {
+      "20": 16,
+      "12": 8
+    }
+  },
+  "runbook_style": {
+    "token_counts": {
+      "deploy_phrase": 3,
+      "feature_flag_phrase": 59,
+      "steps_header": 3,
+      "triage_phrase": 6
+    }
+  },
+  "permissions": {
+    "tasks_file": "data/datasets/tasks_train.jsonl",
+    "tasks_count": 800,
+    "permission_profile_distribution": {
+      "can_assign=True,can_comment=True,can_modify_labels=True,can_publish_status_update=False,can_rollback_deploy=False,can_toggle_feature_flag=False,can_transition=True": 481,
+      "can_assign=True,can_comment=True,can_modify_labels=True,can_publish_status_update=False,can_rollback_deploy=True,can_toggle_feature_flag=False,can_transition=True": 113,
+      "can_assign=True,can_comment=True,can_modify_labels=True,can_publish_status_update=False,can_rollback_deploy=False,can_toggle_feature_flag=True,can_transition=True": 111,
+      "can_assign=True,can_comment=True,can_modify_labels=True,can_publish_status_update=False,can_rollback_deploy=True,can_toggle_feature_flag=True,can_transition=True": 20,
+      "can_assign=True,can_comment=True,can_modify_labels=True,can_publish_status_update=True,can_rollback_deploy=True,can_toggle_feature_flag=True,can_transition=True": 75
+    }
+  }
+}

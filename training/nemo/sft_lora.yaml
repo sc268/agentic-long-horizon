@@ -1,0 +1,38 @@
+experiment_name: atlassian_agentflow_sft_lora
+trainer:
+  devices: 4
+  num_nodes: 1
+  precision: bf16
+  max_steps: 4000
+  val_check_interval: 200
+  gradient_clip_val: 1.0
+model:
+  base_model: meta-llama/Llama-3.1-8B-Instruct
+  sequence_length: 4096
+  peft:
+    scheme: lora
+    target_modules:
+      - q_proj
+      - k_proj
+      - v_proj
+      - o_proj
+    adapter_dim: 32
+    adapter_alpha: 32
+    dropout: 0.05
+  optim:
+    name: adamw
+    lr: 0.00015
+    weight_decay: 0.01
+    scheduler: cosine
+  gradient_checkpointing: true
+data:
+  train_ds:
+    file_path: data/datasets/sft_traces_train.jsonl
+    global_batch_size: 64
+    micro_batch_size: 1
+  validation_ds:
+    file_path: data/datasets/tasks_eval.jsonl
+    global_batch_size: 16
+    micro_batch_size: 1
+output:
+  adapter_dir: artifacts/checkpoints/sft_lora

@@ -1,0 +1,41 @@
+{
+  "tasks": 800,
+  "success_rate": 0.85,
+  "hard_tasks": 120,
+  "had_tool_error_tasks": 13,
+  "include_oracle_labels": true,
+  "oracle_success_rate": 0.95,
+  "oracle_recovery_event_alt_tasks": 102,
+  "oracle_recovery_gap_tasks": 16,
+  "solvable_gap_tasks": 120,
+  "config": {
+    "tasks": "/home/ubuntu/src/agentflow/data/datasets/cv64_k5/fold4/tasks_train.jsonl",
+    "world_root": "/home/ubuntu/src/agentflow/data/synth/worlds_cv64",
+    "num_shards": 1,
+    "shard_index": 0,
+    "base_model": "google/gemma-3-1b-it",
+    "adapter_path": "",
+    "loop_breaker_policy": "hybrid",
+    "max_steps_per_task": 32,
+    "oracle_max_steps_per_task": 32,
+    "max_new_tokens": 64,
+    "seed": 42,
+    "do_sample": false,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "include_oracle_labels": true,
+    "protocol_lock_path": "/home/ubuntu/src/agentflow/training/protocol/protocol_lock_v4_hybrid.json",
+    "protocol_lock": {
+      "protocol_name": "pcv3-hybrid-v4",
+      "progress_controller_version": "v3",
+      "completion_keys_version": "v3",
+      "loop_breaker_policy": "hybrid",
+      "max_steps_per_task": 32,
+      "max_new_tokens": 64,
+      "toolfail_stochastic": false,
+      "toolfail_fail_first_prob": 0.3,
+      "toolfail_burst_prob": 0.15,
+      "toolfail_extra_transient_prob": 0.1
+    }
+  }
+}

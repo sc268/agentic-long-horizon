@@ -1,0 +1,15 @@
+{"request": {"issue_key": "PROJ-K001", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "PROJ-K002", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "PROJ-K003", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "PROJ-1000", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "OPS-1001", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "APP-1002", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "PROJ-1003", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "OPS-1004", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "APP-1005", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "PROJ-1006", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "OPS-1007", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "APP-1008", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "PROJ-1009", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "OPS-1010", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}
+{"request": {"issue_key": "APP-1011", "transition_id": "<id>"}, "response": {"ok": true, "tool_name": "transition", "result": {"status": "<to_status>"}}}

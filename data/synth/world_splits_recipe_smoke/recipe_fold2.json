@@ -1,0 +1,19 @@
+{
+  "train_world_ids": [
+    "world-0001",
+    "world-0002",
+    "world-0003",
+    "world-0004",
+    "world-0007",
+    "world-0008"
+  ],
+  "eval_world_ids": [
+    "world-0005",
+    "world-0006"
+  ],
+  "meta": {
+    "strategy": "kfold",
+    "fold_index": 2,
+    "k": 4
+  }
+}

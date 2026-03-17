@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+*.log
+
+# Local runtime artifacts
+eval/tool_audit.log
+data/synth/sandbox_db.json
+data/synth/sandbox_db_seeded.json
+data/synth/worlds/
+data/datasets/*.jsonl
+data/datasets/scoring_rules.yaml
+eval/eval_results.jsonl
+eval/report.json
+eval/trace_dump.json
+eval/*.json
+eval/*.jsonl
+eval/**/*.json
+eval/**/*.jsonl
+eval/**/*.log
+eval/**/*.md
+eval_*
+eval_runs/
+
+# Optional: model artifacts
+artifacts/
+eval_runs/**/_converted_hf/
+eval_runs/**/hf/
+
+# Local conda envs
+.conda/
+.raytmp/
+.raytmp*/

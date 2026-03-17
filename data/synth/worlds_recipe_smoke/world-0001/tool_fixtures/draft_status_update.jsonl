@@ -1,0 +1,1 @@
+{"request": {"channel": "internal-incident-room", "content": "<draft>"}, "response": {"ok": true, "tool_name": "draft_status_update", "result": {"draft_id": "draft-1"}}}

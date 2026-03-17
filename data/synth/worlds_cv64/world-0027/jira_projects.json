@@ -1,0 +1,54 @@
+[
+  {
+    "key": "PROJ",
+    "name": "Customer Issues",
+    "components": [
+      "checkout",
+      "identity",
+      "search"
+    ],
+    "default_assignee": "alice",
+    "workflow_statuses": [
+      "Review",
+      "Investigating",
+      "Pending",
+      "Closed",
+      "Duplicate"
+    ],
+    "workflow_variant_index": 5
+  },
+  {
+    "key": "OPS",
+    "name": "Ops Incident Queue",
+    "components": [
+      "platform",
+      "infra"
+    ],
+    "default_assignee": "bob",
+    "workflow_statuses": [
+      "Queued",
+      "In Progress",
+      "Waiting for Customer",
+      "Mitigated",
+      "Closed"
+    ],
+    "workflow_variant_index": 1
+  },
+  {
+    "key": "APP",
+    "name": "Application Bugs",
+    "components": [
+      "web",
+      "mobile",
+      "api"
+    ],
+    "default_assignee": "charlie",
+    "workflow_statuses": [
+      "Backlog",
+      "Investigating",
+      "Pending",
+      "Resolved"
+    ],
+    "workflow_variant_index": 1
+  }
+]

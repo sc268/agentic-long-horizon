@@ -1,0 +1,12 @@
+{
+  "protocol_name": "pcv3-hybrid-v4",
+  "progress_controller_version": "v3",
+  "completion_keys_version": "v3",
+  "loop_breaker_policy": "hybrid",
+  "max_steps_per_task": 32,
+  "max_new_tokens": 64,
+  "toolfail_stochastic": false,
+  "toolfail_fail_first_prob": 0.3,
+  "toolfail_burst_prob": 0.15,
+  "toolfail_extra_transient_prob": 0.1
+}

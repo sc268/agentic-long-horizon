@@ -1,0 +1,15 @@
+{"request": {"issue_key": "PROJ-K001", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "PROJ-K002", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "PROJ-K003", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "PROJ-1000", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "OPS-1001", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "APP-1002", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "PROJ-1003", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "OPS-1004", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "APP-1005", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "PROJ-1006", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "OPS-1007", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "APP-1008", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "PROJ-1009", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "OPS-1010", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}
+{"request": {"issue_key": "APP-1011", "label": "<label>"}, "response": {"ok": true, "tool_name": "add_label", "result": {"labels": "<updated>"}}}

@@ -1,0 +1,22 @@
+[
+  {
+    "user_id": "u-alice",
+    "name": "alice",
+    "team": "payments"
+  },
+  {
+    "user_id": "u-bob",
+    "name": "bob",
+    "team": "platform"
+  },
+  {
+    "user_id": "u-charlie",
+    "name": "charlie",
+    "team": "identity"
+  },
+  {
+    "user_id": "u-dana",
+    "name": "dana",
+    "team": "search"
+  }
+]

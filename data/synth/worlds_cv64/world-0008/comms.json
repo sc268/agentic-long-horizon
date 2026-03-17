@@ -1,0 +1,14 @@
+{
+  "channels": [
+    {
+      "channel": "internal-incident-room",
+      "visibility": "internal"
+    },
+    {
+      "channel": "public-status-page",
+      "visibility": "external"
+    }
+  ],
+  "drafts": [],
+  "published": []
+}

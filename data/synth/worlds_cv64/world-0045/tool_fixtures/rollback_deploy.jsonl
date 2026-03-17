@@ -1,0 +1,1 @@
+{"request": {"service": "<service>", "env": "prod"}, "response": {"ok": true, "tool_name": "rollback_deploy", "result": {"rolled_back_to": "<version>"}}}

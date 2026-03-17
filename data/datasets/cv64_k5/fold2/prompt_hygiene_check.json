@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "trace_file": "data/datasets/cv64_k5/fold2/sft_traces_train.jsonl",
+  "num_traces": 760,
+  "num_violating_steps": 0,
+  "examples": []
+}

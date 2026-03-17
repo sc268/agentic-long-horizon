@@ -1,0 +1,1594 @@
+{
+  "jira": {
+    "projects": [
+      {
+        "key": "SUP",
+        "name": "Support"
+      },
+      {
+        "key": "OPS",
+        "name": "Operations"
+      },
+      {
+        "key": "APP",
+        "name": "Application"
+      }
+    ],
+    "issues": [
+      {
+        "key": "SUP-1",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely expired API credential.",
+        "status": "Blocked",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1017"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-2",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely database connection saturation.",
+        "status": "In Progress",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1006"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-3",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely misconfigured cache ttl.",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1019"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-4",
+        "project_key": "SUP",
+        "summary": "Customer reported search latency spikes",
+        "description": "Investigate and resolve search latency spikes. Most likely bad rollout flag targeting.",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1018"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for search latency spikes"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-5",
+        "project_key": "SUP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely stuck worker queue.",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1007"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-6",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely bad rollout flag targeting.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1010"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-7",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely misconfigured cache ttl.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1003"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-8",
+        "project_key": "SUP",
+        "summary": "Customer reported search latency spikes",
+        "description": "Investigate and resolve search latency spikes. Most likely stuck worker queue.",
+        "status": "In Progress",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1015"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for search latency spikes"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-9",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely database connection saturation.",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1010"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-10",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely bad rollout flag targeting.",
+        "status": "In Progress",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1018"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-11",
+        "project_key": "SUP",
+        "summary": "Customer reported search latency spikes",
+        "description": "Investigate and resolve search latency spikes. Most likely bad rollout flag targeting.",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1002"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for search latency spikes"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-12",
+        "project_key": "SUP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely bad rollout flag targeting.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1009"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-13",
+        "project_key": "SUP",
+        "summary": "Customer reported login timeout on mobile",
+        "description": "Investigate and resolve login timeout on mobile. Most likely bad rollout flag targeting.",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1011"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for login timeout on mobile"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-14",
+        "project_key": "SUP",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely misconfigured cache ttl.",
+        "status": "In Progress",
+        "priority": "Low",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1006"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "SUP-15",
+        "project_key": "SUP",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely bad rollout flag targeting.",
+        "status": "To Do",
+        "priority": "Low",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "sup"
+        ],
+        "linked_page_ids": [
+          "1015"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-1",
+        "project_key": "OPS",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely database connection saturation.",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1008"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-2",
+        "project_key": "OPS",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely expired API credential.",
+        "status": "To Do",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1012"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-3",
+        "project_key": "OPS",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely stuck worker queue.",
+        "status": "Blocked",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1007"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-4",
+        "project_key": "OPS",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely database connection saturation.",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1005"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-5",
+        "project_key": "OPS",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely bad rollout flag targeting.",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1017"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-6",
+        "project_key": "OPS",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely database connection saturation.",
+        "status": "Blocked",
+        "priority": "High",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1019"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-7",
+        "project_key": "OPS",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely database connection saturation.",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1012"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-8",
+        "project_key": "OPS",
+        "summary": "Customer reported login timeout on mobile",
+        "description": "Investigate and resolve login timeout on mobile. Most likely bad rollout flag targeting.",
+        "status": "To Do",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1012"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for login timeout on mobile"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-9",
+        "project_key": "OPS",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely bad rollout flag targeting.",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1005"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-10",
+        "project_key": "OPS",
+        "summary": "Customer reported login timeout on mobile",
+        "description": "Investigate and resolve login timeout on mobile. Most likely misconfigured cache ttl.",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1018"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for login timeout on mobile"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-11",
+        "project_key": "OPS",
+        "summary": "Customer reported search latency spikes",
+        "description": "Investigate and resolve search latency spikes. Most likely database connection saturation.",
+        "status": "To Do",
+        "priority": "Low",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1000"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for search latency spikes"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-12",
+        "project_key": "OPS",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely expired API credential.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1011"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-13",
+        "project_key": "OPS",
+        "summary": "Customer reported login timeout on mobile",
+        "description": "Investigate and resolve login timeout on mobile. Most likely misconfigured cache ttl.",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1015"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for login timeout on mobile"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-14",
+        "project_key": "OPS",
+        "summary": "Customer reported search latency spikes",
+        "description": "Investigate and resolve search latency spikes. Most likely misconfigured cache ttl.",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1004"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for search latency spikes"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "OPS-15",
+        "project_key": "OPS",
+        "summary": "Customer reported search latency spikes",
+        "description": "Investigate and resolve search latency spikes. Most likely bad rollout flag targeting.",
+        "status": "Blocked",
+        "priority": "Low",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "ops"
+        ],
+        "linked_page_ids": [
+          "1005"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for search latency spikes"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-1",
+        "project_key": "APP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely expired API credential.",
+        "status": "Blocked",
+        "priority": "High",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1004"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-2",
+        "project_key": "APP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely expired API credential.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1002"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-3",
+        "project_key": "APP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely expired API credential.",
+        "status": "Blocked",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1007"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-4",
+        "project_key": "APP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely database connection saturation.",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1006"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-5",
+        "project_key": "APP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely database connection saturation.",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1015"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-6",
+        "project_key": "APP",
+        "summary": "Customer reported login timeout on mobile",
+        "description": "Investigate and resolve login timeout on mobile. Most likely expired API credential.",
+        "status": "In Progress",
+        "priority": "Low",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1015"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for login timeout on mobile"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-7",
+        "project_key": "APP",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely expired API credential.",
+        "status": "To Do",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1011"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-8",
+        "project_key": "APP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely bad rollout flag targeting.",
+        "status": "In Progress",
+        "priority": "Low",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1006"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-9",
+        "project_key": "APP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely database connection saturation.",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "charlie",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1000"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-10",
+        "project_key": "APP",
+        "summary": "Customer reported login timeout on mobile",
+        "description": "Investigate and resolve login timeout on mobile. Most likely misconfigured cache ttl.",
+        "status": "Blocked",
+        "priority": "Low",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1012"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for login timeout on mobile"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-11",
+        "project_key": "APP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely bad rollout flag targeting.",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": null,
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1010"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-12",
+        "project_key": "APP",
+        "summary": "Customer reported dashboard shows stale data",
+        "description": "Investigate and resolve dashboard shows stale data. Most likely bad rollout flag targeting.",
+        "status": "Blocked",
+        "priority": "Low",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1002"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for dashboard shows stale data"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-13",
+        "project_key": "APP",
+        "summary": "Customer reported payment webhook retries",
+        "description": "Investigate and resolve payment webhook retries. Most likely misconfigured cache ttl.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1004"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for payment webhook retries"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-14",
+        "project_key": "APP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely database connection saturation.",
+        "status": "Blocked",
+        "priority": "Medium",
+        "assignee": "bob",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1015"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      },
+      {
+        "key": "APP-15",
+        "project_key": "APP",
+        "summary": "Customer reported email notifications delayed",
+        "description": "Investigate and resolve email notifications delayed. Most likely database connection saturation.",
+        "status": "To Do",
+        "priority": "Low",
+        "assignee": "alice",
+        "labels": [
+          "synthetic",
+          "app"
+        ],
+        "linked_page_ids": [
+          "1004"
+        ],
+        "incident_timeline": [
+          {
+            "t": "T0",
+            "event": "Alert fired for email notifications delayed"
+          },
+          {
+            "t": "T+10m",
+            "event": "Support escalated to engineering"
+          }
+        ],
+        "comments": [
+          {
+            "author": "support-bot",
+            "text": "Customer impact confirmed on enterprise tenant."
+          }
+        ]
+      }
+    ]
+  },
+  "confluence": {
+    "spaces": [
+      {
+        "key": "SUPPORT",
+        "name": "Support KB"
+      },
+      {
+        "key": "RUNBOOK",
+        "name": "Runbooks"
+      }
+    ],
+    "pages": [
+      {
+        "id": "1000",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 1: search latency spikes",
+        "body": "Symptom: search latency spikes. Likely cause: stuck worker queue. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1001",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 2: dashboard shows stale data",
+        "body": "Symptom: dashboard shows stale data. Likely cause: misconfigured cache ttl. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1002",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 3: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: database connection saturation. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1003",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 4: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: expired API credential. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1004",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 5: email notifications delayed",
+        "body": "Symptom: email notifications delayed. Likely cause: misconfigured cache ttl. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1005",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 6: email notifications delayed",
+        "body": "Symptom: email notifications delayed. Likely cause: stuck worker queue. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1006",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 7: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: misconfigured cache ttl. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1007",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 8: dashboard shows stale data",
+        "body": "Symptom: dashboard shows stale data. Likely cause: bad rollout flag targeting. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1008",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 9: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: stuck worker queue. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1009",
+        "space_key": "SUPPORT",
+        "title": "SUPPORT runbook 10: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: database connection saturation. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1010",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 1: dashboard shows stale data",
+        "body": "Symptom: dashboard shows stale data. Likely cause: misconfigured cache ttl. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1011",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 2: email notifications delayed",
+        "body": "Symptom: email notifications delayed. Likely cause: misconfigured cache ttl. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1012",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 3: payment webhook retries",
+        "body": "Symptom: payment webhook retries. Likely cause: database connection saturation. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1013",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 4: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: database connection saturation. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1014",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 5: email notifications delayed",
+        "body": "Symptom: email notifications delayed. Likely cause: bad rollout flag targeting. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1015",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 6: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: stuck worker queue. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1016",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 7: login timeout on mobile",
+        "body": "Symptom: login timeout on mobile. Likely cause: database connection saturation. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1017",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 8: payment webhook retries",
+        "body": "Symptom: payment webhook retries. Likely cause: expired API credential. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1018",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 9: dashboard shows stale data",
+        "body": "Symptom: dashboard shows stale data. Likely cause: stuck worker queue. Verification: check logs, metrics, and rollback status."
+      },
+      {
+        "id": "1019",
+        "space_key": "RUNBOOK",
+        "title": "RUNBOOK runbook 10: email notifications delayed",
+        "body": "Symptom: email notifications delayed. Likely cause: misconfigured cache ttl. Verification: check logs, metrics, and rollback status."
+      }
+    ]
+  }
+}

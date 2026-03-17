@@ -1,0 +1,60 @@
+{
+  "trace_file": "/home/ubuntu/src/agentflow/data/datasets/cv64_k5/fold0/sft_traces_train.jsonl",
+  "baseline_file": "/home/ubuntu/src/agentflow/data/rl/baselines/cv64_k5/fold0_base_baseline_strict.jsonl",
+  "task_manifests": [
+    "/home/ubuntu/src/agentflow/data/datasets/cv64_k5/fold0/tasks_train.jsonl"
+  ],
+  "include_action_types": [
+    "final",
+    "tool_call"
+  ],
+  "num_traces_total": 756,
+  "num_samples_total": 5858,
+  "num_samples_train": 5273,
+  "num_samples_val": 585,
+  "skipped_non_success_traces": 0,
+  "skipped_steps_due_to_action_filter": 478,
+  "input_len_chars": {
+    "min": 488,
+    "max": 3675,
+    "avg": 2639.75
+  },
+  "output_len_chars": {
+    "min": 92,
+    "max": 201,
+    "avg": 148.18
+  },
+  "seed": 42,
+  "val_ratio": 0.1,
+  "max_samples": 0,
+  "sampling_mode": "hard_mix",
+  "hard_task_ratio": 0.7,
+  "toolfail_task_ratio": 0.0,
+  "anchor_task_pool": "base_success",
+  "hard_task_definition": "recovery_gap",
+  "allow_base_fallback_when_oracle_missing": false,
+  "restrict_to_hard_tasks": false,
+  "sampling_stats": {
+    "mode": "hard_mix",
+    "target_size": 5858,
+    "selected_hard": 4101,
+    "selected_toolfail": 0,
+    "selected_normal": 1757,
+    "selected_backfill": 0,
+    "pool_hard": 260,
+    "pool_toolfail": 650,
+    "pool_normal": 3769,
+    "anchor_task_pool": "base_success"
+  },
+  "baseline_coverage": {
+    "num_tasks_with_baseline": 800,
+    "num_samples_with_baseline": 5858,
+    "num_hard_samples": 4101,
+    "num_toolfail_samples": 4101,
+    "num_recovery_required_samples": 333,
+    "num_recovery_gap_samples": 4101,
+    "num_samples_with_oracle_signal": 5858,
+    "rows_with_oracle_signal_before_sampling": 5858,
+    "rows_without_oracle_signal_before_sampling": 0
+  }
+}

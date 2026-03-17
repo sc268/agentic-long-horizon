@@ -1,0 +1,42 @@
+{
+  "train_world_ids": [
+    "world-0001",
+    "world-0002",
+    "world-0003",
+    "world-0004",
+    "world-0005",
+    "world-0006",
+    "world-0007",
+    "world-0008",
+    "world-0009",
+    "world-0010",
+    "world-0011",
+    "world-0012",
+    "world-0013",
+    "world-0014",
+    "world-0015",
+    "world-0016",
+    "world-0017",
+    "world-0018",
+    "world-0019",
+    "world-0020"
+  ],
+  "eval_world_ids": [
+    "world-0053",
+    "world-0054",
+    "world-0055",
+    "world-0056",
+    "world-0057",
+    "world-0058",
+    "world-0059",
+    "world-0060",
+    "world-0061",
+    "world-0062",
+    "world-0063",
+    "world-0064"
+  ],
+  "meta": {
+    "source_dataset_fold": 4,
+    "dataset_root": "data/datasets/cv64_k5"
+  }
+}

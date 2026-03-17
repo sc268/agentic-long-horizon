@@ -1,0 +1,20 @@
+{
+  "tasks": 800,
+  "success_rate": 0.8675,
+  "hard_tasks": 106,
+  "had_tool_error_tasks": 48,
+  "include_oracle_labels": true,
+  "oracle_success_rate": 0.945,
+  "oracle_recovery_event_alt_tasks": 100,
+  "oracle_recovery_gap_tasks": 0,
+  "solvable_gap_tasks": 106,
+  "merge": {
+    "num_shards": 4,
+    "files": [
+      "/home/ubuntu/src/agentflow/data/rl/baselines/cv64_k5/fold0_base_baseline.shard0.jsonl",
+      "/home/ubuntu/src/agentflow/data/rl/baselines/cv64_k5/fold0_base_baseline.shard1.jsonl",
+      "/home/ubuntu/src/agentflow/data/rl/baselines/cv64_k5/fold0_base_baseline.shard2.jsonl",
+      "/home/ubuntu/src/agentflow/data/rl/baselines/cv64_k5/fold0_base_baseline.shard3.jsonl"
+    ]
+  }
+}

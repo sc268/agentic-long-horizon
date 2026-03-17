@@ -1,0 +1,453 @@
+{
+  "seed": 424242,
+  "worlds": [
+    {
+      "world_id": "world-0001",
+      "world_dir": "data/synth/worlds_cv64/world-0001",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0002",
+      "world_dir": "data/synth/worlds_cv64/world-0002",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0003",
+      "world_dir": "data/synth/worlds_cv64/world-0003",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0004",
+      "world_dir": "data/synth/worlds_cv64/world-0004",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0005",
+      "world_dir": "data/synth/worlds_cv64/world-0005",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0006",
+      "world_dir": "data/synth/worlds_cv64/world-0006",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0007",
+      "world_dir": "data/synth/worlds_cv64/world-0007",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0008",
+      "world_dir": "data/synth/worlds_cv64/world-0008",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0009",
+      "world_dir": "data/synth/worlds_cv64/world-0009",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0010",
+      "world_dir": "data/synth/worlds_cv64/world-0010",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0011",
+      "world_dir": "data/synth/worlds_cv64/world-0011",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0012",
+      "world_dir": "data/synth/worlds_cv64/world-0012",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0013",
+      "world_dir": "data/synth/worlds_cv64/world-0013",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0014",
+      "world_dir": "data/synth/worlds_cv64/world-0014",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0015",
+      "world_dir": "data/synth/worlds_cv64/world-0015",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0016",
+      "world_dir": "data/synth/worlds_cv64/world-0016",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0017",
+      "world_dir": "data/synth/worlds_cv64/world-0017",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0018",
+      "world_dir": "data/synth/worlds_cv64/world-0018",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0019",
+      "world_dir": "data/synth/worlds_cv64/world-0019",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0020",
+      "world_dir": "data/synth/worlds_cv64/world-0020",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0021",
+      "world_dir": "data/synth/worlds_cv64/world-0021",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0022",
+      "world_dir": "data/synth/worlds_cv64/world-0022",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0023",
+      "world_dir": "data/synth/worlds_cv64/world-0023",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0024",
+      "world_dir": "data/synth/worlds_cv64/world-0024",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0025",
+      "world_dir": "data/synth/worlds_cv64/world-0025",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0026",
+      "world_dir": "data/synth/worlds_cv64/world-0026",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0027",
+      "world_dir": "data/synth/worlds_cv64/world-0027",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0028",
+      "world_dir": "data/synth/worlds_cv64/world-0028",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0029",
+      "world_dir": "data/synth/worlds_cv64/world-0029",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0030",
+      "world_dir": "data/synth/worlds_cv64/world-0030",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0031",
+      "world_dir": "data/synth/worlds_cv64/world-0031",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0032",
+      "world_dir": "data/synth/worlds_cv64/world-0032",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0033",
+      "world_dir": "data/synth/worlds_cv64/world-0033",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0034",
+      "world_dir": "data/synth/worlds_cv64/world-0034",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0035",
+      "world_dir": "data/synth/worlds_cv64/world-0035",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0036",
+      "world_dir": "data/synth/worlds_cv64/world-0036",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0037",
+      "world_dir": "data/synth/worlds_cv64/world-0037",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0038",
+      "world_dir": "data/synth/worlds_cv64/world-0038",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0039",
+      "world_dir": "data/synth/worlds_cv64/world-0039",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0040",
+      "world_dir": "data/synth/worlds_cv64/world-0040",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0041",
+      "world_dir": "data/synth/worlds_cv64/world-0041",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0042",
+      "world_dir": "data/synth/worlds_cv64/world-0042",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0043",
+      "world_dir": "data/synth/worlds_cv64/world-0043",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0044",
+      "world_dir": "data/synth/worlds_cv64/world-0044",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0045",
+      "world_dir": "data/synth/worlds_cv64/world-0045",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0046",
+      "world_dir": "data/synth/worlds_cv64/world-0046",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0047",
+      "world_dir": "data/synth/worlds_cv64/world-0047",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0048",
+      "world_dir": "data/synth/worlds_cv64/world-0048",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0049",
+      "world_dir": "data/synth/worlds_cv64/world-0049",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0050",
+      "world_dir": "data/synth/worlds_cv64/world-0050",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0051",
+      "world_dir": "data/synth/worlds_cv64/world-0051",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0052",
+      "world_dir": "data/synth/worlds_cv64/world-0052",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0053",
+      "world_dir": "data/synth/worlds_cv64/world-0053",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0054",
+      "world_dir": "data/synth/worlds_cv64/world-0054",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0055",
+      "world_dir": "data/synth/worlds_cv64/world-0055",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0056",
+      "world_dir": "data/synth/worlds_cv64/world-0056",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0057",
+      "world_dir": "data/synth/worlds_cv64/world-0057",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0058",
+      "world_dir": "data/synth/worlds_cv64/world-0058",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0059",
+      "world_dir": "data/synth/worlds_cv64/world-0059",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0060",
+      "world_dir": "data/synth/worlds_cv64/world-0060",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0061",
+      "world_dir": "data/synth/worlds_cv64/world-0061",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0062",
+      "world_dir": "data/synth/worlds_cv64/world-0062",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0063",
+      "world_dir": "data/synth/worlds_cv64/world-0063",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    },
+    {
+      "world_id": "world-0064",
+      "world_dir": "data/synth/worlds_cv64/world-0064",
+      "issues": 43,
+      "task_candidate_issues": 40,
+      "pages": 24
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"request": {"draft_id": "draft-1", "channel": "public-status-page"}, "response": {"ok": true, "tool_name": "publish_status_update", "result": {"published": true}}}

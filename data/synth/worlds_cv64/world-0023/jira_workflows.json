@@ -1,0 +1,349 @@
+{
+  "PROJ": {
+    "project_key": "PROJ",
+    "statuses": [
+      "Triage",
+      "In Progress",
+      "Waiting for Customer",
+      "Done",
+      "Duplicate"
+    ],
+    "transitions": [
+      {
+        "transition_id": "PROJ-T001",
+        "from_status": "Done",
+        "to_status": "Waiting for Customer",
+        "name": "Move Done -> Waiting for Customer"
+      },
+      {
+        "transition_id": "PROJ-T002",
+        "from_status": "Triage",
+        "to_status": "Waiting for Customer",
+        "name": "Move Triage -> Waiting for Customer"
+      },
+      {
+        "transition_id": "PROJ-T003",
+        "from_status": "Done",
+        "to_status": "Duplicate",
+        "name": "Move Done -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T004",
+        "from_status": "In Progress",
+        "to_status": "Done",
+        "name": "Move In Progress -> Done"
+      },
+      {
+        "transition_id": "PROJ-T005",
+        "from_status": "In Progress",
+        "to_status": "Triage",
+        "name": "Move In Progress -> Triage"
+      },
+      {
+        "transition_id": "PROJ-T006",
+        "from_status": "In Progress",
+        "to_status": "Waiting for Customer",
+        "name": "Move In Progress -> Waiting for Customer"
+      },
+      {
+        "transition_id": "PROJ-T007",
+        "from_status": "Waiting for Customer",
+        "to_status": "Duplicate",
+        "name": "Move Waiting for Customer -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T008",
+        "from_status": "Duplicate",
+        "to_status": "Triage",
+        "name": "Move Duplicate -> Triage"
+      },
+      {
+        "transition_id": "PROJ-T009",
+        "from_status": "Triage",
+        "to_status": "Done",
+        "name": "Move Triage -> Done"
+      },
+      {
+        "transition_id": "PROJ-T010",
+        "from_status": "Triage",
+        "to_status": "In Progress",
+        "name": "Move Triage -> In Progress"
+      },
+      {
+        "transition_id": "PROJ-T011",
+        "from_status": "Waiting for Customer",
+        "to_status": "In Progress",
+        "name": "Move Waiting for Customer -> In Progress"
+      },
+      {
+        "transition_id": "PROJ-T012",
+        "from_status": "Done",
+        "to_status": "Triage",
+        "name": "Move Done -> Triage"
+      },
+      {
+        "transition_id": "PROJ-T013",
+        "from_status": "Duplicate",
+        "to_status": "In Progress",
+        "name": "Move Duplicate -> In Progress"
+      },
+      {
+        "transition_id": "PROJ-T014",
+        "from_status": "Waiting for Customer",
+        "to_status": "Done",
+        "name": "Move Waiting for Customer -> Done"
+      },
+      {
+        "transition_id": "PROJ-T015",
+        "from_status": "Duplicate",
+        "to_status": "Done",
+        "name": "Move Duplicate -> Done"
+      },
+      {
+        "transition_id": "PROJ-T016",
+        "from_status": "Triage",
+        "to_status": "Duplicate",
+        "name": "Move Triage -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T017",
+        "from_status": "Done",
+        "to_status": "In Progress",
+        "name": "Move Done -> In Progress"
+      },
+      {
+        "transition_id": "PROJ-T018",
+        "from_status": "Waiting for Customer",
+        "to_status": "Triage",
+        "name": "Move Waiting for Customer -> Triage"
+      },
+      {
+        "transition_id": "PROJ-T019",
+        "from_status": "In Progress",
+        "to_status": "Duplicate",
+        "name": "Move In Progress -> Duplicate"
+      },
+      {
+        "transition_id": "PROJ-T020",
+        "from_status": "Duplicate",
+        "to_status": "Waiting for Customer",
+        "name": "Move Duplicate -> Waiting for Customer"
+      }
+    ]
+  },
+  "OPS": {
+    "project_key": "OPS",
+    "statuses": [
+      "Intake",
+      "Investigating",
+      "Pending Approval",
+      "Resolved",
+      "Closed"
+    ],
+    "transitions": [
+      {
+        "transition_id": "OPS-T001",
+        "from_status": "Intake",
+        "to_status": "Resolved",
+        "name": "Move Intake -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T002",
+        "from_status": "Intake",
+        "to_status": "Pending Approval",
+        "name": "Move Intake -> Pending Approval"
+      },
+      {
+        "transition_id": "OPS-T003",
+        "from_status": "Closed",
+        "to_status": "Pending Approval",
+        "name": "Move Closed -> Pending Approval"
+      },
+      {
+        "transition_id": "OPS-T004",
+        "from_status": "Pending Approval",
+        "to_status": "Intake",
+        "name": "Move Pending Approval -> Intake"
+      },
+      {
+        "transition_id": "OPS-T005",
+        "from_status": "Pending Approval",
+        "to_status": "Resolved",
+        "name": "Move Pending Approval -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T006",
+        "from_status": "Resolved",
+        "to_status": "Closed",
+        "name": "Move Resolved -> Closed"
+      },
+      {
+        "transition_id": "OPS-T007",
+        "from_status": "Investigating",
+        "to_status": "Pending Approval",
+        "name": "Move Investigating -> Pending Approval"
+      },
+      {
+        "transition_id": "OPS-T008",
+        "from_status": "Resolved",
+        "to_status": "Pending Approval",
+        "name": "Move Resolved -> Pending Approval"
+      },
+      {
+        "transition_id": "OPS-T009",
+        "from_status": "Investigating",
+        "to_status": "Resolved",
+        "name": "Move Investigating -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T010",
+        "from_status": "Intake",
+        "to_status": "Investigating",
+        "name": "Move Intake -> Investigating"
+      },
+      {
+        "transition_id": "OPS-T011",
+        "from_status": "Closed",
+        "to_status": "Investigating",
+        "name": "Move Closed -> Investigating"
+      },
+      {
+        "transition_id": "OPS-T012",
+        "from_status": "Investigating",
+        "to_status": "Closed",
+        "name": "Move Investigating -> Closed"
+      },
+      {
+        "transition_id": "OPS-T013",
+        "from_status": "Pending Approval",
+        "to_status": "Closed",
+        "name": "Move Pending Approval -> Closed"
+      },
+      {
+        "transition_id": "OPS-T014",
+        "from_status": "Resolved",
+        "to_status": "Investigating",
+        "name": "Move Resolved -> Investigating"
+      },
+      {
+        "transition_id": "OPS-T015",
+        "from_status": "Resolved",
+        "to_status": "Intake",
+        "name": "Move Resolved -> Intake"
+      },
+      {
+        "transition_id": "OPS-T016",
+        "from_status": "Closed",
+        "to_status": "Resolved",
+        "name": "Move Closed -> Resolved"
+      },
+      {
+        "transition_id": "OPS-T017",
+        "from_status": "Intake",
+        "to_status": "Closed",
+        "name": "Move Intake -> Closed"
+      },
+      {
+        "transition_id": "OPS-T018",
+        "from_status": "Pending Approval",
+        "to_status": "Investigating",
+        "name": "Move Pending Approval -> Investigating"
+      },
+      {
+        "transition_id": "OPS-T019",
+        "from_status": "Investigating",
+        "to_status": "Intake",
+        "name": "Move Investigating -> Intake"
+      },
+      {
+        "transition_id": "OPS-T020",
+        "from_status": "Closed",
+        "to_status": "Intake",
+        "name": "Move Closed -> Intake"
+      }
+    ]
+  },
+  "APP": {
+    "project_key": "APP",
+    "statuses": [
+      "To Do",
+      "In Progress",
+      "Waiting",
+      "Done"
+    ],
+    "transitions": [
+      {
+        "transition_id": "APP-T001",
+        "from_status": "To Do",
+        "to_status": "Done",
+        "name": "Move To Do -> Done"
+      },
+      {
+        "transition_id": "APP-T002",
+        "from_status": "In Progress",
+        "to_status": "Done",
+        "name": "Move In Progress -> Done"
+      },
+      {
+        "transition_id": "APP-T003",
+        "from_status": "Done",
+        "to_status": "Waiting",
+        "name": "Move Done -> Waiting"
+      },
+      {
+        "transition_id": "APP-T004",
+        "from_status": "Done",
+        "to_status": "In Progress",
+        "name": "Move Done -> In Progress"
+      },
+      {
+        "transition_id": "APP-T005",
+        "from_status": "To Do",
+        "to_status": "In Progress",
+        "name": "Move To Do -> In Progress"
+      },
+      {
+        "transition_id": "APP-T006",
+        "from_status": "Waiting",
+        "to_status": "To Do",
+        "name": "Move Waiting -> To Do"
+      },
+      {
+        "transition_id": "APP-T007",
+        "from_status": "Waiting",
+        "to_status": "Done",
+        "name": "Move Waiting -> Done"
+      },
+      {
+        "transition_id": "APP-T008",
+        "from_status": "In Progress",
+        "to_status": "To Do",
+        "name": "Move In Progress -> To Do"
+      },
+      {
+        "transition_id": "APP-T009",
+        "from_status": "Done",
+        "to_status": "To Do",
+        "name": "Move Done -> To Do"
+      },
+      {
+        "transition_id": "APP-T010",
+        "from_status": "To Do",
+        "to_status": "Waiting",
+        "name": "Move To Do -> Waiting"
+      },
+      {
+        "transition_id": "APP-T011",
+        "from_status": "Waiting",
+        "to_status": "In Progress",
+        "name": "Move Waiting -> In Progress"
+      },
+      {
+        "transition_id": "APP-T012",
+        "from_status": "In Progress",
+        "to_status": "Waiting",
+        "name": "Move In Progress -> Waiting"
+      }
+    ]
+  }
+}

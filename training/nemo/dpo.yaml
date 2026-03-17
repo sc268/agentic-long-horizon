@@ -1,0 +1,28 @@
+experiment_name: atlassian_agentflow_dpo
+trainer:
+  devices: 4
+  num_nodes: 1
+  precision: bf16
+  max_steps: 2000
+alignment:
+  method: dpo
+  beta: 0.1
+model:
+  base_model: meta-llama/Llama-3.1-8B-Instruct
+  peft:
+    scheme: lora
+    target_modules:
+      - q_proj
+      - k_proj
+      - v_proj
+      - o_proj
+    adapter_dim: 32
+    adapter_alpha: 32
+    dropout: 0.05
+data:
+  preference_ds:
+    file_path: data/datasets/dpo_pairs_train.jsonl
+    global_batch_size: 32
+    micro_batch_size: 1
+output:
+  adapter_dir: artifacts/checkpoints/dpo_lora

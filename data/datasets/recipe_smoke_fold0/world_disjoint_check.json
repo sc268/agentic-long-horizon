@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "train_world_ids": [
+    "world-0003",
+    "world-0004",
+    "world-0005",
+    "world-0006",
+    "world-0007",
+    "world-0008"
+  ],
+  "eval_world_ids": [
+    "world-0001",
+    "world-0002"
+  ],
+  "safety_world_ids": [
+    "world-0001",
+    "world-0002"
+  ],
+  "toolfail_world_ids": [
+    "world-0001",
+    "world-0002"
+  ],
+  "eval_union_world_ids": [
+    "world-0001",
+    "world-0002"
+  ],
+  "overlaps": {
+    "train_vs_eval": [],
+    "train_vs_safety": [],
+    "train_vs_toolfail": [],
+    "train_vs_eval_union": []
+  },
+  "overlap_count_union": 0
+}

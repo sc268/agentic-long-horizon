@@ -1,0 +1,50 @@
+{
+  "trace_file": "data/datasets/sft_traces_train.jsonl",
+  "baseline_file": "data/rl/baselines/cv64_k5/fold0_base_baseline.jsonl",
+  "task_manifests": [
+    "data/datasets/cv64_k5/fold0/tasks_train.jsonl"
+  ],
+  "include_action_types": [
+    "final",
+    "tool_call"
+  ],
+  "num_traces_total": 800,
+  "num_samples_total": 6170,
+  "num_samples_train": 5553,
+  "num_samples_val": 617,
+  "skipped_non_success_traces": 0,
+  "skipped_steps_due_to_action_filter": 511,
+  "input_len_chars": {
+    "min": 488,
+    "max": 3458,
+    "avg": 2404.54
+  },
+  "output_len_chars": {
+    "min": 92,
+    "max": 201,
+    "avg": 145.17
+  },
+  "seed": 42,
+  "val_ratio": 0.1,
+  "max_samples": 0,
+  "sampling_mode": "hard_mix",
+  "hard_task_ratio": 0.4,
+  "toolfail_task_ratio": 0.4,
+  "sampling_stats": {
+    "mode": "hard_mix",
+    "target_size": 6170,
+    "selected_hard": 2468,
+    "selected_toolfail": 0,
+    "selected_normal": 1234,
+    "selected_backfill": 2468,
+    "pool_hard": 1521,
+    "pool_toolfail": 0,
+    "pool_normal": 4649
+  },
+  "baseline_coverage": {
+    "num_tasks_with_baseline": 800,
+    "num_samples_with_baseline": 6170,
+    "num_hard_samples": 3100,
+    "num_toolfail_samples": 0
+  }
+}

@@ -1,0 +1,9 @@
+[project]
+name = "atlassian-agentflow-nemo"
+version = "0.1.0"
+description = "AgentFlow + NeMo scaffold for Atlassian-style tool-using agents"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["agentflow_adapter", "tools", "eval"]

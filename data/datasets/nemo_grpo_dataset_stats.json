@@ -1,0 +1,26 @@
+{
+  "trace_file": "data/datasets/sft_traces_train.jsonl",
+  "include_action_types": [
+    "final",
+    "tool_call"
+  ],
+  "num_traces_total": 800,
+  "num_samples_total": 6123,
+  "num_samples_train": 5511,
+  "num_samples_val": 612,
+  "skipped_non_success_traces": 0,
+  "skipped_steps_due_to_action_filter": 505,
+  "input_len_chars": {
+    "min": 416,
+    "max": 3386,
+    "avg": 2304.31
+  },
+  "output_len_chars": {
+    "min": 92,
+    "max": 201,
+    "avg": 144.87
+  },
+  "seed": 42,
+  "val_ratio": 0.1,
+  "max_samples": 0
+}

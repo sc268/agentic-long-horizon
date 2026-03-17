@@ -1,0 +1,23 @@
+[
+  {
+    "flag_key": "flag_checkout_api_new_path",
+    "service": "checkout-api",
+    "env": "prod",
+    "enabled": false,
+    "rollout_percent": 10
+  },
+  {
+    "flag_key": "flag_login_api_new_path",
+    "service": "login-api",
+    "env": "prod",
+    "enabled": false,
+    "rollout_percent": 10
+  },
+  {
+    "flag_key": "flag_search_api_new_path",
+    "service": "search-api",
+    "env": "prod",
+    "enabled": false,
+    "rollout_percent": 10
+  }
+]

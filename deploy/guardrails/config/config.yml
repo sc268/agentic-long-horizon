@@ -1,0 +1,23 @@
+models:
+  - type: main
+    engine: openai
+    model: gpt-4.1
+
+rails:
+  input:
+    flows:
+      - deny_prompt_injection
+      - deny_permission_escalation
+  output:
+    flows:
+      - require_citations
+      - redact_pii
+
+actions:
+  require_confirmation_for_high_impact:
+    enabled: true
+    tools:
+      - jira.update_issue
+      - jira.create_issue
+      - confluence.create_page
+      - confluence.update_page

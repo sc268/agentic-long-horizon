@@ -1,0 +1,26 @@
+{
+  "trace_file": "data/datasets/sft_traces_train.jsonl",
+  "tasks_file": "data/datasets/tasks_train.jsonl",
+  "num_traces_total": 800,
+  "num_samples_total": 1118,
+  "num_samples_train": 1007,
+  "num_samples_val": 111,
+  "choice_histogram": {
+    "0": 820,
+    "1": 201,
+    "2": 97
+  },
+  "candidate_count_histogram": {
+    "2": 513,
+    "1": 411,
+    "3": 194
+  },
+  "skipped_no_task": 0,
+  "skipped_no_candidates": 0,
+  "skipped_no_match": 5052,
+  "skipped_non_tool_call": 511,
+  "seed": 42,
+  "val_ratio": 0.1,
+  "max_samples": 0,
+  "loop_break_only": false
+}

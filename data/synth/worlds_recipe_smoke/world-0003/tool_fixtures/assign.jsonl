@@ -1,0 +1,15 @@
+{"request": {"issue_key": "PROJ-K001", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "PROJ-K002", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "PROJ-K003", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "PROJ-1000", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "OPS-1001", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "APP-1002", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "PROJ-1003", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "OPS-1004", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "APP-1005", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "PROJ-1006", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "OPS-1007", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "APP-1008", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "PROJ-1009", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "OPS-1010", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
+{"request": {"issue_key": "APP-1011", "assignee": "<name>"}, "response": {"ok": true, "tool_name": "assign", "result": {"assignee": "<name>"}}}
